@@ -1,6 +1,6 @@
 {
-    "firecrawl_api_key": "fc-fbc15c3895d24e28add1772650e15437",
-    "deepseek_api_key": "sk-a53efd2f2fb046eda169dea0dd06589a",
+    "firecrawl_api_key": "",
+    "deepseek_api_key": "",
     "target_websites": [
         "https://hk.finance.yahoo.com/topic/%E6%96%B0%E8%82%A1IPO/",
         "https://www.etnet.com.hk/www/tc/stocks/ipo-news",
