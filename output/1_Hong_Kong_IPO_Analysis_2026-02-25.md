@@ -1,0 +1,19 @@
+# Hong Kong IPO Analysis Report
+
+Generated on: 2026-02-25 14:31:40
+
+| Company (EN) | Company (ZH) | Status | Notes | Source | Email | Phone | Address | Website |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ningbo Yunsheng | 宁波韵升 | A1 Submitted | Ningbo Yunsheng plans Hong Kong IPO to accelerate internationalization strategy | https://finance.sina.com.cn/stock/relnews/cn/2026-02-09/doc-inhmfumc9064190.shtml | webmaster@ysweb.com | 0574-27862218 | N/A | https://www.yunsheng.com/en/ |
+| Tanboer Group Co., Ltd. | 坦博尔集团股份有限公司 | A1 Submitted | Tanboer plans Hong Kong IPO with compliance queries and pre-IPO dividend controversy. | https://www.21jingji.com/article/20260224/herald/c2f8b547fef153874d5b08706de71a03.html | info@tanboerofficial.com | N/A | N/A | https://tanboerofficial.com/?srsltid=AfmBOooYUG3963fSlAOgztjp1BQGNYODUPEnVFbv_SUeUq3ezPBPQt9C |
+| Huaming Equipment | 华明装备 | Announced | Plans Hong Kong IPO to boost international expansion and report strong financial growth. | https://finance.sina.com.cn/roll/2026-02-24/doc-inhnwmhw6158496.shtml | intl@huaming.com | N/A | N/A | https://www.intl-huaming.com/ |
+| Nanjing Nuoling Biological Technology Co., Ltd. | 南京诺令生物科技股份有限公司 | A1 Submitted | Nuoling Biology plans HK IPO despite losses and high R&D | https://finance.eastmoney.com/a/202602243653025755.html | sales@njleonbiotech.com | +86 25 86557173/ 58067593/ 83751537 | N/A | http://www.njleonbiotech.com/index_en.html |
+| Hefei Cooding Microelectronics Co., Ltd. | 合肥酷芯微电子股份有限公司 | A1 Submitted | Anhui AI chip maker Cooding Microelectronics submits HKEX IPO application, with storage chip leader GigaDevice holding over 10% stake. | https://www.stcn.com/article/detail/3620233.html | info@artosyn.cn | 021-61422387 | N/A | http://www.artosyn.cn/ |
+| Beruan Technology | 伯镭科技 | A1 Submitted | Beruan Technology plans Hong Kong IPO for electric autonomous mining trucks | https://finance.eastmoney.com/a/202602163651166714.html | N/A | N/A | N/A | https://boonray.com/ |
+| Lukecher Technology | 鹿客科技 | A1 Submitted | Lukecher Technology submits Hong Kong IPO application | https://finance.eastmoney.com/a/202602103646733163.html | mkt@lockin.com | 400-068-6699 | N/A | https://home.lockin.com/ |
+| BrainCo | 强脑科技 | Rumors | BrainCo rumored to submit confidential IPO application to Hong Kong Stock Exchange | https://www.stcn.com/article/detail/3612276.html | general@brainco.tech | N/A | N/A | https://www.brainco.tech/ |
+| Shandong XinDe Technology Co., Ltd. | 山东信得科技股份有限公司 | A1 Submitted | Shandong XinDe Technology submits IPO application to HKEX with nearly 10 billion revenue and 50% gross margin. | https://finance.sina.com.cn/jjxw/2026-02-20/doc-inhnmres3211894.shtml | admin@sd-xdgt.com | +86-133-0635-0745 | N/A | https://www.sdxindesteel.com/ |
+| Dier Laser | 帝尔激光 | Planning | Dier Laser plans H-share IPO in Hong Kong | https://finance.sina.com.cn/roll/2026-01-28/doc-inhiwahw4975183.shtml | dr@drlaser.com.cn | +86-27-87922082/87922387 | N/A | https://www.drlaser.com.cn/en/AboutDier/index.aspx |
+| Huayi Technology | 华依科技 | A1 Submitted | Huayi Technology submits H-share IPO application to Hong Kong Stock Exchange | https://finance.sina.com.cn/stock/bxjj/2026-02-24/doc-inhnxtah5782298.shtml | sales@w-ibeda.com | 021-61051388 | N/A | https://www.w-ibeda.com/ |
+| Qunhe Technology | 群核科技 | A1 Submitted | Third time applying for Hong Kong IPO as China's largest spatial design software provider. | https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-02-25/doc-inhnyqfw5376651.shtml | hr@qunhemail.com | 0571-89936057 | N/A | https://manycoretech.com/ |
+| Egor | 伊戈爾 | A1 Submitted | Egor submits H-share IPO application to HKEX main board | http://www.aastocks.com/tc/stocks/analysis/stock-aafn-con/00388/AAFN/NOW.1500074/hk-stock-news | sales@eaglerise.com | 0796 899 2968 | N/A | http://www.eaglerise.cn/ |

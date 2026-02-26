@@ -1,8 +1,5 @@
-firecrawl-py
-pandas
-fpdf
-openpyxl
 requests
-beautifulsoup4
-python-dotenv
-mcp
+openai
+reportlab
+pywin32
+firecrawl-py
